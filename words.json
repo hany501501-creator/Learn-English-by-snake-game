@@ -1,0 +1,2538 @@
+[
+  {
+    "word": "bed",
+    "ar": "سرير",
+    "emoji": "🛏️",
+    "category": "home",
+    "unit": 1,
+    "id": 1
+  },
+  {
+    "word": "big",
+    "ar": "كبير",
+    "emoji": "🐘",
+    "category": "qualities",
+    "unit": 1,
+    "id": 2
+  },
+  {
+    "word": "bin",
+    "ar": "سلة مهملات",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 3
+  },
+  {
+    "word": "box",
+    "ar": "صندوق",
+    "emoji": "📦",
+    "category": "home",
+    "unit": 1,
+    "id": 4
+  },
+  {
+    "word": "bun",
+    "ar": "خبز مستدير",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 5
+  },
+  {
+    "word": "bus",
+    "ar": "حافلة",
+    "emoji": "🚌",
+    "category": "places",
+    "unit": 1,
+    "id": 6
+  },
+  {
+    "word": "cap",
+    "ar": "قبعة",
+    "emoji": "🧢",
+    "category": "clothes",
+    "unit": 1,
+    "id": 7
+  },
+  {
+    "word": "car",
+    "ar": "سيارة",
+    "emoji": "🚗",
+    "category": "places",
+    "unit": 1,
+    "id": 8
+  },
+  {
+    "word": "cow",
+    "ar": "بقرة",
+    "emoji": "🐮",
+    "category": "animal",
+    "unit": 1,
+    "id": 9
+  },
+  {
+    "word": "cut",
+    "ar": "يقطع",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 10
+  },
+  {
+    "word": "dig",
+    "ar": "يحفر",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 11
+  },
+  {
+    "word": "dip",
+    "ar": "يغمس",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 12
+  },
+  {
+    "word": "dog",
+    "ar": "كلب",
+    "emoji": "🐶",
+    "category": "animal",
+    "unit": 1,
+    "id": 13
+  },
+  {
+    "word": "dot",
+    "ar": "نقطة",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 14
+  },
+  {
+    "word": "eat",
+    "ar": "يأكل",
+    "emoji": "🍽️",
+    "category": "actions",
+    "unit": 1,
+    "id": 15
+  },
+  {
+    "word": "egg",
+    "ar": "بيضة",
+    "emoji": "🥚",
+    "category": "food",
+    "unit": 1,
+    "id": 16
+  },
+  {
+    "word": "fig",
+    "ar": "تين",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 17
+  },
+  {
+    "word": "fin",
+    "ar": "زعنفة",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 18
+  },
+  {
+    "word": "fog",
+    "ar": "ضباب",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 19
+  },
+  {
+    "word": "hat",
+    "ar": "قبعة",
+    "emoji": "🧢",
+    "category": "clothes",
+    "unit": 1,
+    "id": 20
+  },
+  {
+    "word": "hen",
+    "ar": "دجاجة",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 21
+  },
+  {
+    "word": "hip",
+    "ar": "ورك",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 22
+  },
+  {
+    "word": "hop",
+    "ar": "يقفز",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 23
+  },
+  {
+    "word": "hot",
+    "ar": "حار",
+    "emoji": "🔥",
+    "category": "qualities",
+    "unit": 1,
+    "id": 24
+  },
+  {
+    "word": "hug",
+    "ar": "يعانق",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 25
+  },
+  {
+    "word": "hut",
+    "ar": "كوخ",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 26
+  },
+  {
+    "word": "ill",
+    "ar": "مريض",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 27
+  },
+  {
+    "word": "ink",
+    "ar": "حبر",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 28
+  },
+  {
+    "word": "jet",
+    "ar": "طائرة نفاثة",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 29
+  },
+  {
+    "word": "jug",
+    "ar": "إبريق",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 30
+  },
+  {
+    "word": "lip",
+    "ar": "شفة",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 31
+  },
+  {
+    "word": "log",
+    "ar": "قطعة خشب",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 32
+  },
+  {
+    "word": "man",
+    "ar": "رجل",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 33
+  },
+  {
+    "word": "map",
+    "ar": "خريطة",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 34
+  },
+  {
+    "word": "mat",
+    "ar": "حصيرة",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 35
+  },
+  {
+    "word": "mix",
+    "ar": "يمزج",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 36
+  },
+  {
+    "word": "mop",
+    "ar": "ممسحة",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 37
+  },
+  {
+    "word": "mug",
+    "ar": "كوب",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 38
+  },
+  {
+    "word": "nut",
+    "ar": "جوزة",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 39
+  },
+  {
+    "word": "pan",
+    "ar": "مقلاة",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 40
+  },
+  {
+    "word": "pen",
+    "ar": "قلم حبر",
+    "emoji": "🖊️",
+    "category": "school",
+    "unit": 1,
+    "id": 41
+  },
+  {
+    "word": "pet",
+    "ar": "حيوان أليف",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 42
+  },
+  {
+    "word": "pop",
+    "ar": "ينفجر",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 43
+  },
+  {
+    "word": "pot",
+    "ar": "قدر",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 44
+  },
+  {
+    "word": "run",
+    "ar": "يجري",
+    "emoji": "🏃",
+    "category": "actions",
+    "unit": 1,
+    "id": 45
+  },
+  {
+    "word": "sad",
+    "ar": "حزين",
+    "emoji": "😢",
+    "category": "qualities",
+    "unit": 1,
+    "id": 46
+  },
+  {
+    "word": "sit",
+    "ar": "يجلس",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 47
+  },
+  {
+    "word": "sky",
+    "ar": "سماء",
+    "emoji": "🌌",
+    "category": "nature",
+    "unit": 1,
+    "id": 48
+  },
+  {
+    "word": "sun",
+    "ar": "شمس",
+    "emoji": "☀️",
+    "category": "nature",
+    "unit": 1,
+    "id": 49
+  },
+  {
+    "word": "van",
+    "ar": "شاحنة صغيرة",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 50
+  },
+  {
+    "word": "wet",
+    "ar": "مبلل",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 51
+  },
+  {
+    "word": "win",
+    "ar": "يفوز",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 52
+  },
+  {
+    "word": "bird",
+    "ar": "طائر",
+    "emoji": "🐦",
+    "category": "animal",
+    "unit": 1,
+    "id": 53
+  },
+  {
+    "word": "blue",
+    "ar": "أزرق",
+    "emoji": "🔵",
+    "category": "colors",
+    "unit": 1,
+    "id": 54
+  },
+  {
+    "word": "cage",
+    "ar": "قفص",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 55
+  },
+  {
+    "word": "cake",
+    "ar": "كعكة",
+    "emoji": "🍰",
+    "category": "food",
+    "unit": 1,
+    "id": 56
+  },
+  {
+    "word": "cold",
+    "ar": "بارد",
+    "emoji": "🧊",
+    "category": "qualities",
+    "unit": 1,
+    "id": 57
+  },
+  {
+    "word": "cook",
+    "ar": "يطبخ",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 58
+  },
+  {
+    "word": "desk",
+    "ar": "مكتب",
+    "emoji": "🪑",
+    "category": "school",
+    "unit": 1,
+    "id": 59
+  },
+  {
+    "word": "doll",
+    "ar": "دمية",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 60
+  },
+  {
+    "word": "drum",
+    "ar": "طبلة",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 61
+  },
+  {
+    "word": "duck",
+    "ar": "بطة",
+    "emoji": "🦆",
+    "category": "animal",
+    "unit": 1,
+    "id": 62
+  },
+  {
+    "word": "fall",
+    "ar": "يسقط",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 63
+  },
+  {
+    "word": "foot",
+    "ar": "قدم",
+    "emoji": "🦶",
+    "category": "body",
+    "unit": 1,
+    "id": 64
+  },
+  {
+    "word": "fork",
+    "ar": "شوكة",
+    "emoji": "🍴",
+    "category": "home",
+    "unit": 1,
+    "id": 65
+  },
+  {
+    "word": "frog",
+    "ar": "ضفدع",
+    "emoji": "🐸",
+    "category": "animal",
+    "unit": 1,
+    "id": 66
+  },
+  {
+    "word": "goat",
+    "ar": "ماعز",
+    "emoji": "🐐",
+    "category": "animal",
+    "unit": 1,
+    "id": 67
+  },
+  {
+    "word": "hair",
+    "ar": "شعر",
+    "emoji": "💇",
+    "category": "body",
+    "unit": 1,
+    "id": 68
+  },
+  {
+    "word": "hear",
+    "ar": "يسمع",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 69
+  },
+  {
+    "word": "jump",
+    "ar": "يقفز",
+    "emoji": "🤸",
+    "category": "actions",
+    "unit": 1,
+    "id": 70
+  },
+  {
+    "word": "june",
+    "ar": "يونيو",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 71
+  },
+  {
+    "word": "king",
+    "ar": "ملك",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 72
+  },
+  {
+    "word": "kite",
+    "ar": "طائرة ورقية",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 73
+  },
+  {
+    "word": "lamp",
+    "ar": "مصباح",
+    "emoji": "💡",
+    "category": "home",
+    "unit": 1,
+    "id": 74
+  },
+  {
+    "word": "leaf",
+    "ar": "ورقة شجر",
+    "emoji": "🍃",
+    "category": "nature",
+    "unit": 1,
+    "id": 75
+  },
+  {
+    "word": "lion",
+    "ar": "أسد",
+    "emoji": "🦁",
+    "category": "animal",
+    "unit": 1,
+    "id": 76
+  },
+  {
+    "word": "milk",
+    "ar": "حليب",
+    "emoji": "🥛",
+    "category": "food",
+    "unit": 1,
+    "id": 77
+  },
+  {
+    "word": "moon",
+    "ar": "قمر",
+    "emoji": "🌙",
+    "category": "nature",
+    "unit": 1,
+    "id": 78
+  },
+  {
+    "word": "nail",
+    "ar": "مسمار",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 79
+  },
+  {
+    "word": "neck",
+    "ar": "رقبة",
+    "emoji": "🧍",
+    "category": "body",
+    "unit": 1,
+    "id": 80
+  },
+  {
+    "word": "nose",
+    "ar": "أنف",
+    "emoji": "👃",
+    "category": "body",
+    "unit": 1,
+    "id": 81
+  },
+  {
+    "word": "oven",
+    "ar": "فرن",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 82
+  },
+  {
+    "word": "play",
+    "ar": "يلعب",
+    "emoji": "🎮",
+    "category": "actions",
+    "unit": 1,
+    "id": 83
+  },
+  {
+    "word": "rice",
+    "ar": "أرز",
+    "emoji": "🍚",
+    "category": "food",
+    "unit": 1,
+    "id": 84
+  },
+  {
+    "word": "ring",
+    "ar": "خاتم",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 85
+  },
+  {
+    "word": "shop",
+    "ar": "متجر",
+    "emoji": "🏬",
+    "category": "places",
+    "unit": 1,
+    "id": 86
+  },
+  {
+    "word": "sink",
+    "ar": "حوض",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 87
+  },
+  {
+    "word": "skip",
+    "ar": "يقفز",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 88
+  },
+  {
+    "word": "soup",
+    "ar": "حساء",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 89
+  },
+  {
+    "word": "star",
+    "ar": "نجمة",
+    "emoji": "⭐",
+    "category": "nature",
+    "unit": 1,
+    "id": 90
+  },
+  {
+    "word": "swim",
+    "ar": "يسبح",
+    "emoji": "🏊",
+    "category": "actions",
+    "unit": 1,
+    "id": 91
+  },
+  {
+    "word": "toes",
+    "ar": "أصابع القدم",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 92
+  },
+  {
+    "word": "vase",
+    "ar": "مزهرية",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 93
+  },
+  {
+    "word": "vest",
+    "ar": "صديري",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 94
+  },
+  {
+    "word": "wall",
+    "ar": "حائط",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 95
+  },
+  {
+    "word": "warm",
+    "ar": "دافئ",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 96
+  },
+  {
+    "word": "wind",
+    "ar": "رياح",
+    "emoji": "🌬️",
+    "category": "nature",
+    "unit": 1,
+    "id": 97
+  },
+  {
+    "word": "yawn",
+    "ar": "يتثاءب",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 98
+  },
+  {
+    "word": "zero",
+    "ar": "صفر",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 99
+  },
+  {
+    "word": "angry",
+    "ar": "غاضب",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 100
+  },
+  {
+    "word": "arrow",
+    "ar": "سهم",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 101
+  },
+  {
+    "word": "beach",
+    "ar": "شاطئ",
+    "emoji": "🏖️",
+    "category": "nature",
+    "unit": 1,
+    "id": 102
+  },
+  {
+    "word": "black",
+    "ar": "أسود",
+    "emoji": "⚫",
+    "category": "colors",
+    "unit": 1,
+    "id": 103
+  },
+  {
+    "word": "board",
+    "ar": "سبورة",
+    "emoji": "🟩",
+    "category": "school",
+    "unit": 1,
+    "id": 104
+  },
+  {
+    "word": "bread",
+    "ar": "خبز",
+    "emoji": "🍞",
+    "category": "food",
+    "unit": 1,
+    "id": 105
+  },
+  {
+    "word": "brush",
+    "ar": "فرشاة",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 106
+  },
+  {
+    "word": "catch",
+    "ar": "يمسك",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 107
+  },
+  {
+    "word": "chair",
+    "ar": "كرسي",
+    "emoji": "🪑",
+    "category": "school",
+    "unit": 1,
+    "id": 108
+  },
+  {
+    "word": "clock",
+    "ar": "ساعة حائط",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 109
+  },
+  {
+    "word": "cloud",
+    "ar": "سحابة",
+    "emoji": "☁️",
+    "category": "nature",
+    "unit": 1,
+    "id": 110
+  },
+  {
+    "word": "color",
+    "ar": "لون",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 111
+  },
+  {
+    "word": "couch",
+    "ar": "أريكة",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 112
+  },
+  {
+    "word": "elbow",
+    "ar": "مرفق",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 113
+  },
+  {
+    "word": "enjoy",
+    "ar": "يستمتع",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 114
+  },
+  {
+    "word": "enter",
+    "ar": "يدخل",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 115
+  },
+  {
+    "word": "grass",
+    "ar": "عشب",
+    "emoji": "🌱",
+    "category": "nature",
+    "unit": 1,
+    "id": 116
+  },
+  {
+    "word": "green",
+    "ar": "أخضر",
+    "emoji": "🟢",
+    "category": "colors",
+    "unit": 1,
+    "id": 117
+  },
+  {
+    "word": "happy",
+    "ar": "سعيد",
+    "emoji": "😊",
+    "category": "qualities",
+    "unit": 1,
+    "id": 118
+  },
+  {
+    "word": "hello",
+    "ar": "مرحبًا",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 119
+  },
+  {
+    "word": "horse",
+    "ar": "حصان",
+    "emoji": "🐴",
+    "category": "animal",
+    "unit": 1,
+    "id": 120
+  },
+  {
+    "word": "house",
+    "ar": "منزل",
+    "emoji": "🏠",
+    "category": "home",
+    "unit": 1,
+    "id": 121
+  },
+  {
+    "word": "jeans",
+    "ar": "جينز",
+    "emoji": "👖",
+    "category": "clothes",
+    "unit": 1,
+    "id": 122
+  },
+  {
+    "word": "juice",
+    "ar": "عصير",
+    "emoji": "🧃",
+    "category": "food",
+    "unit": 1,
+    "id": 123
+  },
+  {
+    "word": "lemon",
+    "ar": "ليمون",
+    "emoji": "🍋",
+    "category": "food",
+    "unit": 1,
+    "id": 124
+  },
+  {
+    "word": "lunch",
+    "ar": "غداء",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 125
+  },
+  {
+    "word": "mango",
+    "ar": "مانجو",
+    "emoji": "🥭",
+    "category": "food",
+    "unit": 1,
+    "id": 126
+  },
+  {
+    "word": "olive",
+    "ar": "زيتونة",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 127
+  },
+  {
+    "word": "quack",
+    "ar": "صوت البط",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 128
+  },
+  {
+    "word": "queen",
+    "ar": "ملكة",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 129
+  },
+  {
+    "word": "quiet",
+    "ar": "هادئ",
+    "emoji": "🤫",
+    "category": "qualities",
+    "unit": 1,
+    "id": 130
+  },
+  {
+    "word": "rainy",
+    "ar": "ممطر",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 131
+  },
+  {
+    "word": "robot",
+    "ar": "روبوت",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 132
+  },
+  {
+    "word": "shape",
+    "ar": "شكل",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 133
+  },
+  {
+    "word": "share",
+    "ar": "يشارك",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 134
+  },
+  {
+    "word": "shiny",
+    "ar": "لامع",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 135
+  },
+  {
+    "word": "sleep",
+    "ar": "ينام",
+    "emoji": "😴",
+    "category": "actions",
+    "unit": 1,
+    "id": 136
+  },
+  {
+    "word": "slide",
+    "ar": "ينزلق",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 137
+  },
+  {
+    "word": "smell",
+    "ar": "يشم",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 138
+  },
+  {
+    "word": "smile",
+    "ar": "يبتسم",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 139
+  },
+  {
+    "word": "snail",
+    "ar": "حلزون",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 140
+  },
+  {
+    "word": "snake",
+    "ar": "ثعبان",
+    "emoji": "🐍",
+    "category": "animal",
+    "unit": 1,
+    "id": 141
+  },
+  {
+    "word": "split",
+    "ar": "يقسم",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 142
+  },
+  {
+    "word": "spoon",
+    "ar": "ملعقة",
+    "emoji": "🥄",
+    "category": "home",
+    "unit": 1,
+    "id": 143
+  },
+  {
+    "word": "stand",
+    "ar": "يقف",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 144
+  },
+  {
+    "word": "sunny",
+    "ar": "مشمس",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 145
+  },
+  {
+    "word": "swing",
+    "ar": "أرجوحة",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 146
+  },
+  {
+    "word": "table",
+    "ar": "منضدة",
+    "emoji": "🪑",
+    "category": "school",
+    "unit": 1,
+    "id": 147
+  },
+  {
+    "word": "taste",
+    "ar": "يتذوق",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 148
+  },
+  {
+    "word": "throw",
+    "ar": "يرمي",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 149
+  },
+  {
+    "word": "tiger",
+    "ar": "نمر",
+    "emoji": "🐯",
+    "category": "animal",
+    "unit": 1,
+    "id": 150
+  },
+  {
+    "word": "tired",
+    "ar": "متعب",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 151
+  },
+  {
+    "word": "today",
+    "ar": "اليوم",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 152
+  },
+  {
+    "word": "touch",
+    "ar": "يلمس",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 153
+  },
+  {
+    "word": "truck",
+    "ar": "شاحنة",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 154
+  },
+  {
+    "word": "watch",
+    "ar": "يشاهد",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 155
+  },
+  {
+    "word": "water",
+    "ar": "ماء",
+    "emoji": "💧",
+    "category": "food",
+    "unit": 1,
+    "id": 156
+  },
+  {
+    "word": "windy",
+    "ar": "عاصف",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 157
+  },
+  {
+    "word": "zebra",
+    "ar": "حمار وحشي",
+    "emoji": "🦓",
+    "category": "animal",
+    "unit": 1,
+    "id": 158
+  },
+  {
+    "word": "animal",
+    "ar": "حيوان",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 159
+  },
+  {
+    "word": "august",
+    "ar": "أغسطس",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 160
+  },
+  {
+    "word": "banana",
+    "ar": "موزة",
+    "emoji": "🍌",
+    "category": "food",
+    "unit": 1,
+    "id": 161
+  },
+  {
+    "word": "carrot",
+    "ar": "جزرة",
+    "emoji": "🥕",
+    "category": "food",
+    "unit": 1,
+    "id": 162
+  },
+  {
+    "word": "circle",
+    "ar": "دائرة",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 163
+  },
+  {
+    "word": "closet",
+    "ar": "خزانة",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 164
+  },
+  {
+    "word": "cloudy",
+    "ar": "غائم",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 165
+  },
+  {
+    "word": "dinner",
+    "ar": "عشاء",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 166
+  },
+  {
+    "word": "flower",
+    "ar": "زهرة",
+    "emoji": "🌸",
+    "category": "nature",
+    "unit": 1,
+    "id": 167
+  },
+  {
+    "word": "friday",
+    "ar": "الجمعة",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 168
+  },
+  {
+    "word": "fridge",
+    "ar": "ثلاجة",
+    "emoji": "🧊",
+    "category": "home",
+    "unit": 1,
+    "id": 169
+  },
+  {
+    "word": "friend",
+    "ar": "صديق",
+    "emoji": "🧑‍🤝‍🧑",
+    "category": "people",
+    "unit": 1,
+    "id": 170
+  },
+  {
+    "word": "gloves",
+    "ar": "قفازات",
+    "emoji": "🧤",
+    "category": "clothes",
+    "unit": 1,
+    "id": 171
+  },
+  {
+    "word": "grapes",
+    "ar": "عنب",
+    "emoji": "🍇",
+    "category": "food",
+    "unit": 1,
+    "id": 172
+  },
+  {
+    "word": "guitar",
+    "ar": "جيتار",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 173
+  },
+  {
+    "word": "insect",
+    "ar": "حشرة",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 174
+  },
+  {
+    "word": "monday",
+    "ar": "الاثنين",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 175
+  },
+  {
+    "word": "number",
+    "ar": "رقم",
+    "emoji": "🔢",
+    "category": "school",
+    "unit": 1,
+    "id": 176
+  },
+  {
+    "word": "object",
+    "ar": "شيء",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 177
+  },
+  {
+    "word": "parrot",
+    "ar": "ببغاء",
+    "emoji": "🦜",
+    "category": "animal",
+    "unit": 1,
+    "id": 178
+  },
+  {
+    "word": "pencil",
+    "ar": "قلم رصاص",
+    "emoji": "✏️",
+    "category": "school",
+    "unit": 1,
+    "id": 179
+  },
+  {
+    "word": "potato",
+    "ar": "بطاطس",
+    "emoji": "🥔",
+    "category": "food",
+    "unit": 1,
+    "id": 180
+  },
+  {
+    "word": "rabbit",
+    "ar": "أرنب",
+    "emoji": "🐰",
+    "category": "animal",
+    "unit": 1,
+    "id": 181
+  },
+  {
+    "word": "rocket",
+    "ar": "صاروخ",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 182
+  },
+  {
+    "word": "scared",
+    "ar": "خائف",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 183
+  },
+  {
+    "word": "school",
+    "ar": "مدرسة",
+    "emoji": "🏫",
+    "category": "school",
+    "unit": 1,
+    "id": 184
+  },
+  {
+    "word": "spider",
+    "ar": "عنكبوت",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 185
+  },
+  {
+    "word": "spring",
+    "ar": "ربيع",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 186
+  },
+  {
+    "word": "square",
+    "ar": "مربع",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 187
+  },
+  {
+    "word": "street",
+    "ar": "شارع",
+    "emoji": "🛣️",
+    "category": "places",
+    "unit": 1,
+    "id": 188
+  },
+  {
+    "word": "strong",
+    "ar": "قوي",
+    "emoji": "💪",
+    "category": "qualities",
+    "unit": 1,
+    "id": 189
+  },
+  {
+    "word": "summer",
+    "ar": "صيف",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 190
+  },
+  {
+    "word": "sunday",
+    "ar": "الأحد",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 191
+  },
+  {
+    "word": "toilet",
+    "ar": "مرحاض",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 192
+  },
+  {
+    "word": "tomato",
+    "ar": "طماطم",
+    "emoji": "🍅",
+    "category": "food",
+    "unit": 1,
+    "id": 193
+  },
+  {
+    "word": "tongue",
+    "ar": "لسان",
+    "emoji": "👅",
+    "category": "body",
+    "unit": 1,
+    "id": 194
+  },
+  {
+    "word": "turtle",
+    "ar": "سلحفاة",
+    "emoji": "🐢",
+    "category": "animal",
+    "unit": 1,
+    "id": 195
+  },
+  {
+    "word": "unlock",
+    "ar": "يفتح القفل",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 196
+  },
+  {
+    "word": "violin",
+    "ar": "كمان",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 197
+  },
+  {
+    "word": "window",
+    "ar": "نافذة",
+    "emoji": "🪟",
+    "category": "home",
+    "unit": 1,
+    "id": 198
+  },
+  {
+    "word": "winter",
+    "ar": "شتاء",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 199
+  },
+  {
+    "word": "yellow",
+    "ar": "أصفر",
+    "emoji": "🟡",
+    "category": "colors",
+    "unit": 1,
+    "id": 200
+  },
+  {
+    "word": "yogurt",
+    "ar": "زبادي",
+    "emoji": "🥣",
+    "category": "food",
+    "unit": 1,
+    "id": 201
+  },
+  {
+    "word": "zigzag",
+    "ar": "متعرج",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 202
+  },
+  {
+    "word": "zipper",
+    "ar": "سحّاب",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 203
+  },
+  {
+    "word": "bedroom",
+    "ar": "غرفة نوم",
+    "emoji": "🛏️",
+    "category": "home",
+    "unit": 1,
+    "id": 204
+  },
+  {
+    "word": "brother",
+    "ar": "أخ",
+    "emoji": "👦",
+    "category": "people",
+    "unit": 1,
+    "id": 205
+  },
+  {
+    "word": "giraffe",
+    "ar": "زرافة",
+    "emoji": "🦒",
+    "category": "animal",
+    "unit": 1,
+    "id": 206
+  },
+  {
+    "word": "goodbye",
+    "ar": "وداعًا",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 207
+  },
+  {
+    "word": "january",
+    "ar": "يناير",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 208
+  },
+  {
+    "word": "kitchen",
+    "ar": "مطبخ",
+    "emoji": "🍳",
+    "category": "home",
+    "unit": 1,
+    "id": 209
+  },
+  {
+    "word": "octopus",
+    "ar": "أخطبوط",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 210
+  },
+  {
+    "word": "ostrich",
+    "ar": "نعامة",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 211
+  },
+  {
+    "word": "parents",
+    "ar": "والدان",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 212
+  },
+  {
+    "word": "teacher",
+    "ar": "معلم",
+    "emoji": "👩‍🏫",
+    "category": "school",
+    "unit": 1,
+    "id": 213
+  },
+  {
+    "word": "tuesday",
+    "ar": "الثلاثاء",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 214
+  },
+  {
+    "word": "bathroom",
+    "ar": "حمام",
+    "emoji": "🚿",
+    "category": "home",
+    "unit": 1,
+    "id": 215
+  },
+  {
+    "word": "building",
+    "ar": "مبنى",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 216
+  },
+  {
+    "word": "comeback",
+    "ar": "عودة",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 217
+  },
+  {
+    "word": "december",
+    "ar": "ديسمبر",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 218
+  },
+  {
+    "word": "eggplant",
+    "ar": "باذنجان",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 219
+  },
+  {
+    "word": "elephant",
+    "ar": "فيل",
+    "emoji": "🐘",
+    "category": "animal",
+    "unit": 1,
+    "id": 220
+  },
+  {
+    "word": "february",
+    "ar": "فبراير",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 221
+  },
+  {
+    "word": "hospital",
+    "ar": "مستشفى",
+    "emoji": "🏥",
+    "category": "places",
+    "unit": 1,
+    "id": 222
+  },
+  {
+    "word": "kangaroo",
+    "ar": "كنغر",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 223
+  },
+  {
+    "word": "question",
+    "ar": "سؤال",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 224
+  },
+  {
+    "word": "sandwich",
+    "ar": "شطيرة",
+    "emoji": "🥪",
+    "category": "food",
+    "unit": 1,
+    "id": 225
+  },
+  {
+    "word": "saturday",
+    "ar": "السبت",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 226
+  },
+  {
+    "word": "thursday",
+    "ar": "الخميس",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 227
+  },
+  {
+    "word": "triangle",
+    "ar": "مثلث",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 228
+  },
+  {
+    "word": "umbrella",
+    "ar": "مظلة",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 229
+  },
+  {
+    "word": "breakfast",
+    "ar": "إفطار",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 230
+  },
+  {
+    "word": "butterfly",
+    "ar": "فراشة",
+    "emoji": "🦋",
+    "category": "animal",
+    "unit": 1,
+    "id": 231
+  },
+  {
+    "word": "jellyfish",
+    "ar": "قنديل البحر",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 232
+  },
+  {
+    "word": "rectangle",
+    "ar": "مستطيل",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 233
+  },
+  {
+    "word": "surprised",
+    "ar": "متفاجئ",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 234
+  },
+  {
+    "word": "vegetable",
+    "ar": "خضار",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 235
+  },
+  {
+    "word": "wednesday",
+    "ar": "الأربعاء",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 1,
+    "id": 236
+  },
+  {
+    "word": "grandfather",
+    "ar": "جد",
+    "emoji": "👴",
+    "category": "people",
+    "unit": 1,
+    "id": 237
+  },
+  {
+    "word": "grandmother",
+    "ar": "جدة",
+    "emoji": "👵",
+    "category": "people",
+    "unit": 1,
+    "id": 238
+  },
+  {
+    "word": "brick",
+    "ar": "طوبة",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 2,
+    "id": 239
+  },
+  {
+    "word": "bring",
+    "ar": "يحضر",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 2,
+    "id": 240
+  },
+  {
+    "word": "bud",
+    "ar": "برعم",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 2,
+    "id": 241
+  },
+  {
+    "word": "can",
+    "ar": "يستطيع",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 2,
+    "id": 242
+  },
+  {
+    "word": "city",
+    "ar": "مدينة",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 2,
+    "id": 243
+  },
+  {
+    "word": "close",
+    "ar": "يغلق",
+    "emoji": "🚪",
+    "category": "actions",
+    "unit": 2,
+    "id": 244
+  },
+  {
+    "word": "cod",
+    "ar": "سمك القد",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 2,
+    "id": 245
+  },
+  {
+    "word": "country",
+    "ar": "بلد",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 2,
+    "id": 246
+  },
+  {
+    "word": "den",
+    "ar": "عرين",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 2,
+    "id": 247
+  },
+  {
+    "word": "dime",
+    "ar": "عملة معدنية من عشرة سنتات",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 2,
+    "id": 248
+  },
+  {
+    "word": "dry",
+    "ar": "جاف",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 2,
+    "id": 249
+  },
+  {
+    "word": "dug",
+    "ar": "حفر",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 2,
+    "id": 250
+  },
+  {
+    "word": "dune",
+    "ar": "كثيب رملي",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 2,
+    "id": 251
+  },
+  {
+    "word": "fat",
+    "ar": "سمين",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 2,
+    "id": 252
+  },
+  {
+    "word": "fed",
+    "ar": "أطعم",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 2,
+    "id": 253
+  },
+  {
+    "word": "fee",
+    "ar": "رسوم",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 2,
+    "id": 254
+  },
+  {
+    "word": "fever",
+    "ar": "حمى",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 2,
+    "id": 255
+  },
+  {
+    "word": "fit",
+    "ar": "لائق بدنيًا",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 2,
+    "id": 256
+  },
+  {
+    "word": "fly",
+    "ar": "يطير",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 2,
+    "id": 257
+  },
+  {
+    "word": "fox",
+    "ar": "ثعلب",
+    "emoji": "🦊",
+    "category": "animal",
+    "unit": 2,
+    "id": 258
+  },
+  {
+    "word": "fry",
+    "ar": "يقلي",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 2,
+    "id": 259
+  },
+  {
+    "word": "funny",
+    "ar": "مضحك",
+    "emoji": "😄",
+    "category": "qualities",
+    "unit": 2,
+    "id": 260
+  },
+  {
+    "word": "fur",
+    "ar": "فرو",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 2,
+    "id": 261
+  },
+  {
+    "word": "gap",
+    "ar": "فجوة",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 2,
+    "id": 262
+  },
+  {
+    "word": "gas",
+    "ar": "غاز",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 2,
+    "id": 263
+  },
+  {
+    "word": "gum",
+    "ar": "لثة",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 2,
+    "id": 264
+  },
+  {
+    "word": "gut",
+    "ar": "أحشاء",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 2,
+    "id": 265
+  },
+  {
+    "word": "item",
+    "ar": "عنصر",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 2,
+    "id": 266
+  },
+  {
+    "word": "jam",
+    "ar": "مربى",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 2,
+    "id": 267
+  },
+  {
+    "word": "jar",
+    "ar": "برطمان",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 2,
+    "id": 268
+  },
+  {
+    "word": "just",
+    "ar": "حالًا",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 2,
+    "id": 269
+  },
+  {
+    "word": "key",
+    "ar": "مفتاح",
+    "emoji": "🔑",
+    "category": "home",
+    "unit": 2,
+    "id": 270
+  },
+  {
+    "word": "kid",
+    "ar": "طفل",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 2,
+    "id": 271
+  },
+  {
+    "word": "kit",
+    "ar": "طقم أدوات",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 2,
+    "id": 272
+  },
+  {
+    "word": "lab",
+    "ar": "معمل",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 2,
+    "id": 273
+  },
+  {
+    "word": "lad",
+    "ar": "شاب",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 2,
+    "id": 274
+  },
+  {
+    "word": "let",
+    "ar": "يسمح",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 2,
+    "id": 275
+  },
+  {
+    "word": "letter",
+    "ar": "رسالة",
+    "emoji": "🔤",
+    "category": "school",
+    "unit": 2,
+    "id": 276
+  },
+  {
+    "word": "look",
+    "ar": "ينظر",
+    "emoji": "👀",
+    "category": "actions",
+    "unit": 2,
+    "id": 277
+  },
+  {
+    "word": "mane",
+    "ar": "لبدة",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 2,
+    "id": 278
+  },
+  {
+    "word": "mom",
+    "ar": "أم",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 2,
+    "id": 279
+  },
+  {
+    "word": "net",
+    "ar": "شبكة",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 2,
+    "id": 280
+  },
+  {
+    "word": "new",
+    "ar": "جديد",
+    "emoji": "🆕",
+    "category": "qualities",
+    "unit": 2,
+    "id": 281
+  },
+  {
+    "word": "night",
+    "ar": "ليل",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 2,
+    "id": 282
+  },
+  {
+    "word": "nip",
+    "ar": "يقرص",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 2,
+    "id": 283
+  },
+  {
+    "word": "nor",
+    "ar": "ولا",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 2,
+    "id": 284
+  },
+  {
+    "word": "picture",
+    "ar": "صورة",
+    "emoji": "🖼️",
+    "category": "school",
+    "unit": 2,
+    "id": 285
+  },
+  {
+    "word": "pig",
+    "ar": "خنزير",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 2,
+    "id": 286
+  },
+  {
+    "word": "prize",
+    "ar": "جائزة",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 2,
+    "id": 287
+  },
+  {
+    "word": "prune",
+    "ar": "يقلم",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 2,
+    "id": 288
+  },
+  {
+    "word": "put",
+    "ar": "يضع",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 2,
+    "id": 289
+  },
+  {
+    "word": "radio",
+    "ar": "راديو",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 2,
+    "id": 290
+  },
+  {
+    "word": "rag",
+    "ar": "خرقة",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 2,
+    "id": 291
+  },
+  {
+    "word": "raw",
+    "ar": "نيء",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 2,
+    "id": 292
+  },
+  {
+    "word": "red",
+    "ar": "أحمر",
+    "emoji": "🔴",
+    "category": "colors",
+    "unit": 2,
+    "id": 293
+  },
+  {
+    "word": "rid",
+    "ar": "يتخلص من",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 2,
+    "id": 294
+  },
+  {
+    "word": "rip",
+    "ar": "يمزق",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 2,
+    "id": 295
+  },
+  {
+    "word": "river",
+    "ar": "نهر",
+    "emoji": "🏞️",
+    "category": "nature",
+    "unit": 2,
+    "id": 296
+  },
+  {
+    "word": "rob",
+    "ar": "يسرق",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 2,
+    "id": 297
+  },
+  {
+    "word": "rod",
+    "ar": "قضيب",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 2,
+    "id": 298
+  },
+  {
+    "word": "rot",
+    "ar": "يتعفن",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 2,
+    "id": 299
+  },
+  {
+    "word": "rub",
+    "ar": "يفرك",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 2,
+    "id": 300
+  },
+  {
+    "word": "rug",
+    "ar": "سجادة",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 2,
+    "id": 301
+  },
+  {
+    "word": "sand",
+    "ar": "رمل",
+    "emoji": "🏝️",
+    "category": "nature",
+    "unit": 2,
+    "id": 302
+  },
+  {
+    "word": "sap",
+    "ar": "عصارة نبات",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 2,
+    "id": 303
+  },
+  {
+    "word": "saw",
+    "ar": "ينشر",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 2,
+    "id": 304
+  },
+  {
+    "word": "say",
+    "ar": "يقول",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 2,
+    "id": 305
+  },
+  {
+    "word": "scam",
+    "ar": "احتيال",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 2,
+    "id": 306
+  },
+  {
+    "word": "strap",
+    "ar": "حزام",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 2,
+    "id": 307
+  },
+  {
+    "word": "tall",
+    "ar": "طويل",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 2,
+    "id": 308
+  },
+  {
+    "word": "ten",
+    "ar": "عشرة",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 2,
+    "id": 309
+  },
+  {
+    "word": "theme",
+    "ar": "موضوع",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 2,
+    "id": 310
+  },
+  {
+    "word": "twine",
+    "ar": "يلف",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 2,
+    "id": 311
+  },
+  {
+    "word": "use",
+    "ar": "يستخدم",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 2,
+    "id": 312
+  },
+  {
+    "word": "weathe",
+    "ar": "طقس",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 2,
+    "id": 313
+  },
+  {
+    "word": "why",
+    "ar": "لماذا",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 2,
+    "id": 314
+  },
+  {
+    "word": "wig",
+    "ar": "شعر مستعار",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 2,
+    "id": 315
+  },
+  {
+    "word": "wit",
+    "ar": "فطنة",
+    "emoji": "📖",
+    "category": "vocabulary",
+    "unit": 2,
+    "id": 316
+  },
+  {
+    "word": "zoo",
+    "ar": "حديقة حيوان",
+    "emoji": "🦁",
+    "category": "places",
+    "unit": 2,
+    "id": 317
+  }
+]

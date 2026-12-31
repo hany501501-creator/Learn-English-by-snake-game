@@ -1,0 +1,50 @@
+VISUAL REVIEW OF THE 39 PREVIOUSLY FLAGGED SENTENCES
+Sources: Primary word list PDF (29 pages) and Grade 1 additional list PDF (10 pages).
+Reviewed the example column in rendered PDF page images, not OCR alone.
+The 39 original flagged rows are listed below. Index is zero-based within sentences.json.
+Some PDF source examples contain visible typos; corrected educational English is retained and noted.
+
+52. win [primary PDF p.7] : They won the match. | Matches visible example wording (OCR mismatch only).
+150. tiger [primary PDF p.18] : I saw a tiger in the zoo. | PDF ends with zoo without terminal period; game normalizes punctuation.
+219. eggplant [primary PDF p.26] : I like eating eggplant. | Matches visible example wording (OCR mismatch only).
+239. brick [additional PDF p.2] : This is a pile of bricks | PDF text has no final period; game preserves it.
+240. bring [additional PDF p.2] : I'll bring a bottle of water. | Matches visible example wording (OCR mismatch only).
+241. bud [additional PDF p.2] : The bush has plenty of buds but no flowers yet. | Matches visible example wording (OCR mismatch only).
+242. bus [additional PDF p.2] : I usually go to work by bus. | Matches visible example wording (OCR mismatch only).
+243. can [additional PDF p.2] : I can do it myself. | Matches visible example wording (OCR mismatch only).
+244. city [additional PDF p.2] : I live in a big city. | Matches visible example wording (OCR mismatch only).
+245. clock [additional PDF p.2] : She looked at the clock on the wall. It was now 2:30. | Matches visible example wording (OCR mismatch only).
+246. close [additional PDF p.2] : Please close the door. | Matches visible example wording (OCR mismatch only).
+247. cod [additional PDF p.2] : I like eating cod fish. | PDF visibly prints eayjng; game keeps grammatically corrected eating.
+248. color [additional PDF p.2] : The color of blood is red. | Matches visible example wording (OCR mismatch only).
+263. fin [additional PDF p.4] : I saw a fish with spiny fins. | Matches visible example wording (OCR mismatch only).
+267. fox [additional PDF p.4] : I saw a fox in the zoo. | Matches visible example wording (OCR mismatch only).
+275. gut [additional PDF p.5] : I saw the guts of the fish. | Matches visible example wording (OCR mismatch only).
+277. jam [additional PDF p.5] : I bought a jar of jam. | Matches visible example wording (OCR mismatch only).
+278. jar [additional PDF p.5] : I bought a jar of jam. | Matches visible example wording (OCR mismatch only).
+285. lad [additional PDF p.6] : Life was hard when I was a lad. | Matches visible example wording (OCR mismatch only).
+293. mom [additional PDF p.6] : Mom, do you know where I left my keys? | Matches visible example wording (OCR mismatch only).
+297. nip [additional PDF p.7] : The dog nipped my ankles. | Matches visible example wording (OCR mismatch only).
+298. nor [additional PDF p.7] : It's neither good nor bad. | Matches visible example wording (OCR mismatch only).
+299. picture [additional PDF p.7] : I hung the picture on the wall. | Matches visible example wording (OCR mismatch only).
+300. pig [additional PDF p.7] : The kids eat like pigs. | Matches visible example wording (OCR mismatch only).
+301. prize [additional PDF p.7] : He won first/second/third prize. | Matches visible example wording (OCR mismatch only).
+302. prune [additional PDF p.7] : She carefully pruned the hedge. | Matches visible example wording (OCR mismatch only).
+303. put [additional PDF p.7] : I put the keys on the table. | Matches visible example wording (OCR mismatch only).
+304. radio [additional PDF p.7] : Turn up/down/on/off the radio. | Matches visible example wording (OCR mismatch only).
+305. rag [additional PDF p.7] : He used a rag to mop up the spill. | PDF uses lowercase he; game uses capital He.
+306. raw [additional PDF p.7] : You can eat raw carrots. | Matches visible example wording (OCR mismatch only).
+307. red [additional PDF p.7] : I like those dark red apples. | Matches visible example wording (OCR mismatch only).
+308. rid [additional PDF p.8] : I thought I'd never be rid of that cold. | Matches visible example wording (OCR mismatch only).
+310. river [additional PDF p.8] : They have a house on the river. | PDF visibly prints hey have; game keeps corrected They have.
+315. rug [additional PDF p.8] : I accidentally spilled tea on the rug. | Matches visible example wording (OCR mismatch only).
+317. sand [additional PDF p.8] : The beaches are covered with pinkish sand. | PDF visibly prints he beaches; game keeps corrected The beaches.
+322. strap [additional PDF p.9] : I have a leather strap. | Matches visible example wording (OCR mismatch only).
+332. wig [additional PDF p.10] : She was wearing a blonde wig. | Matches visible example wording (OCR mismatch only).
+333. window [additional PDF p.10] : She opened a window to let in some air. | Matches visible example wording (OCR mismatch only).
+334. wit [additional PDF p.10] : She is full of wit and vivacity. | Matches visible example wording (OCR mismatch only).
+
+IMPORTANT OUT-OF-SCOPE SOURCE INVENTORY ISSUE: The additional PDF contains an egg example (The egg will hatch about 10 days after it is laid.) and a zoo example (We always visit the zoo.) that are not separate rows in the 334-row sentence bank. The request here was review of the 39 flagged existing rows, not full reconstruction of every source row.
+The source PDF also contains a visibly incomplete example for big (He is a big), preserved as source text.
+Visual review of these 39 is complete; full source inventory and all remaining 295 rows were not newly reviewed visually in this pass.
+No browser gameplay test was performed.

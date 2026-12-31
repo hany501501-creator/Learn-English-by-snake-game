@@ -1,0 +1,3 @@
+Arabic translations populated: 334/334 sentences; 316/316 words.
+Newly populated: 186 sentences.
+IMPORTANT: OCR source has corrupt English text, and some new English corrections are inferred, NOT checked word-for-word against PDF scans. This is a REVIEW DRAFT, not a publication-ready version.

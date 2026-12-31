@@ -1,0 +1,9 @@
+SOURCE INVENTORY AUDIT - PRIMARY 1 + GRADE 1 ADDITIONAL LIST
+Primary PDF: numbering reaches 239, but its examples correspond to 238 records in the bank. Printed numbering is not a reliable count of rows; no additional missing word was identified from its example-column OCR comparison. All 238 existing primary-list examples were located in OCR apart from a tiger OCR false negative, which was visually verified.
+Additional PDF: 98 visibly printed word/example rows (page 2: 10 rows, pages 3-8: 12 rows each, page 9: 11 rows, page 10: 5 rows). The printed row numbering skips number 4 on page 2.
+Previous project: 316 distinct words, 334 example rows (238 primary + 96 additional).
+Missing additional-list records identified visually:
+- egg | The egg will hatch about 10 days after it is laid. | ستفقس البيضة بعد نحو عشرة أيام من وضعها. | PDF page 3. Word egg already exists from primary list, so add only the second sentence.
+- zoo | We always visit the zoo. | نزور حديقة الحيوان دائمًا. | PDF page 10. Add word and example.
+Updated project: 317 distinct words, 336 example rows (238 primary + 98 additional). All 317 words have at least one example and every example maps to a word.
+Source has some typos and incomplete examples; see VISUAL_REVIEW_39_RESULTS.txt. Existing game functions were preserved. This is a content inventory correction, not a full gameplay browser test.

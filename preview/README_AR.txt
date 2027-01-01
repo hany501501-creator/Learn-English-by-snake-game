@@ -1,7 +1,14 @@
-Magic Snake V19.2 - Al Azhar PDF bank - REVIEW BUILD
+Magic Snake V19.2 - نسخة اختبار منفصلة (317 كلمة / 336 مثالًا)
 
-Extracted entries: 334; distinct words: 316; examples: 334.
-Source 1: 238 extracted of expected 239; source 2: 96 extracted rows (printed numbering has gaps).
-IMPORTANT: OCR text has NOT been fully proofread; this is a review build, not a verified final release.
-Original game controls, listen button and layout retained. Existing teacher assignments stored locally may need to be reselected.
-Open index.html after extraction; deploy entire folder to HTTPS for PWA.
+1. ارفع محتويات هذه الحزمة داخل مجلد مستقل مثل preview/ في مستودع GitHub، وليس فوق ملفات النسخة الأصلية.
+2. فعّل GitHub Pages على الفرع الذي يحتوي المجلد، ثم افتح مسار preview/ عبر عنوان Pages الفعلي للمستودع.
+3. يحتاج الصوت إلى تفاعل الطالب مع زر «استمع»، وقد تختلف الأصوات المتاحة حسب المتصفح والجهاز.
+4. لإعداد تجربة الطالب، افتح تبويب المعلم، حدد الكلمات والجمل، ثم احفظ التكليف.
+5. النسخة لا تتضمن تحققًا فعليًا على أجهزة Android/iPhone؛ اختبر الاستماع والسحب والاتجاهين والتثبيت على الأجهزة.
+6. لم تُراجع جميع الجمل مقابل ملفي PDF حرفيًا. هناك نصوص إنجليزية من OCR تحتاج مراجعة (مثل He is a big و They live on a busy) وكلمة weathe؛ لم نغيّرها بالتخمين.
+7. لا ترفع بيانات طلاب حقيقية قبل مراجعة آلية الحفظ المحلي ورمز المعلم المحلي؛ ليس نظام تسجيل دخول آمنًا.
+8. البيانات محفوظة في localStorage لكل نطاق/مسار أصل، وقد لا تنتقل تلقائيًا من النسخة الأصلية إلى عنوان جديد؛ استخدم تصدير/استيراد النسخة الاحتياطية عند الحاجة.
+
+تم توحيد أسماء الملفات، تحديث أرقام لوحة المعلم، مزامنة ملفات JSON مع data.js، وتحديث اسم ذاكرة Service Worker. لم يُنشر أي شيء على GitHub من هنا.
+
+تحديث الوضع الأفقي: تكبير لوحة الثعبان مع نقل عناصر التحكم والمعلومات إلى أسفلها، دون تغيير JavaScript أو بنك الكلمات والجمل. لاستبدال النسخة التجريبية ارفع الملفات داخل preview فقط.

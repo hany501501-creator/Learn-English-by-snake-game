@@ -34,3 +34,31 @@
 }
 @media (max-width:370px){.hero{height:94px}.pill{font-size:.65rem}.tabs button{font-size:.81rem}.step{font-size:.68rem}.side{grid-template-columns:65px minmax(0,1fr)}.side .picture{font-size:2.6rem;min-height:65px}.side>.row button{font-size:.78rem}}
 @media (max-width:699px) and (orientation:landscape){.hero{height:55px}.hero p{display:none}.steps{display:none}.board{max-width:min(100%,calc(100dvh - 140px))}}
+
+/* V19.2 landscape phone: prioritize the game board; controls remain below. */
+@media (orientation: landscape) and (pointer: coarse) and (max-height: 650px) {
+  html, body { overflow-x: hidden; }
+  main { max-width: none; width: 100%; padding-inline: 6px; }
+  .panel { padding: 6px; margin-bottom: 7px; }
+  .playLayout { display: flex; flex-direction: column; align-items: center; gap: 8px; width: 100%; }
+  .playLayout > .gestureBadge { order: 0; width: 100%; max-width: none; }
+  .playLayout > .board {
+    order: 1;
+    box-sizing: border-box;
+    width: min(calc(100vw - 28px), calc(100dvh - 112px));
+    max-width: none;
+    min-width: 0;
+    margin: 0 auto;
+    padding: 7px;
+    flex: 0 0 auto;
+  }
+  .playLayout > .board canvas { width: 100%; height: auto; max-height: none; aspect-ratio: 1 / 1; }
+  .playLayout > .side {
+    order: 2;
+    box-sizing: border-box;
+    width: min(100%, 900px);
+    max-width: none;
+    margin: 0 auto;
+  }
+  .playLayout > .side .row button { min-height: 44px; }
+}

@@ -71,3 +71,6 @@
  .playLayout > .board canvas.wideBoard { width:100%;height:auto;aspect-ratio:28 / 12;max-height:none; }
  .playLayout > .side { order:2;width:min(100%,900px);max-width:none;margin:auto; }
 }
+
+/* Independent pronunciation speed control, separate from snake movement speed. */
+.speechRateControl{display:flex;align-items:center;justify-content:center;gap:8px;flex-wrap:wrap;flex:1 1 210px;background:#fff;border:2px solid #c1ddf2;border-radius:14px;padding:8px 10px;font-weight:700;min-height:48px}.speechRateControl input{width:clamp(100px,18vw,190px);accent-color:#1867ad}.speechRateControl output{min-width:3.5em;direction:ltr;text-align:center}.side .row .speechRateControl{margin:0}

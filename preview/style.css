@@ -62,3 +62,12 @@
   }
   .playLayout > .side .row button { min-height: 44px; }
 }
+
+/* Landscape gameplay uses a genuine 28 x 12 rectangular grid, not a stretched square. */
+@media (orientation: landscape) and (pointer: coarse) {
+ .playLayout { display:flex;flex-direction:column;align-items:center;gap:8px; }
+ .playLayout > .gestureBadge { order:0;width:100%; }
+ .playLayout > .board { order:1;width:min(calc(100vw - 28px),calc((100dvh - 115px)*2.333333));max-width:none;min-width:0;margin:0 auto;padding:6px; }
+ .playLayout > .board canvas.wideBoard { width:100%;height:auto;aspect-ratio:28 / 12;max-height:none; }
+ .playLayout > .side { order:2;width:min(100%,900px);max-width:none;margin:auto; }
+}
